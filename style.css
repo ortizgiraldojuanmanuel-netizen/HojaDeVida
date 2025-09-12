@@ -78,10 +78,10 @@ ul {
 }
 
 .print-button{
-    background: #0d460f;
+    background: #3A86FF;
     color: white;
     border:none;
-    padding: 18px 20px;
+    padding: 14px 18px;
     border-radius: 5px;
     cursor:pointer;
     font-size: 15px;
@@ -93,4 +93,11 @@ ul {
     .print-button-container{
         display:none;
     }
+}
+
+.footer-text {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: #555;
 }
